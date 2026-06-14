@@ -275,6 +275,7 @@ const siteContent = {
               tag: "探店",
               meta: "第一次遇见，就想再来一次",
               image: "./assets/img/foods/store/1.jpg",
+              previewImage: "./assets/img/foods/store/previews/1.jpg",
               tone: "#f0dacb",
               accent: "#8d4f2d",
               height: 360
@@ -285,6 +286,7 @@ const siteContent = {
               tag: "探店",
               meta: "一张餐桌，也能安放那天的心情",
               image: "./assets/img/foods/store/2.jpg",
+              previewImage: "./assets/img/foods/store/previews/2.jpg",
               tone: "#ecd8cc",
               accent: "#936752",
               height: 470

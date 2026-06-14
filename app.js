@@ -276,6 +276,7 @@
         const image =
           entry.image ||
           createPlaceholder(entry.title, entry.tone, entry.accent, entry.height);
+        const previewImage = entry.previewImage || image;
 
         if (imageOnly) {
           return (
@@ -284,16 +285,19 @@
             "; --accent:" +
             entry.accent +
             ';" data-reveal>' +
-            '<button class="masonry-media image-lightbox-trigger" type="button" data-lightbox-src="' +
+            '<button class="masonry-media progressive-media image-lightbox-trigger" type="button" data-lightbox-src="' +
             image +
             '" data-lightbox-alt="' +
             entry.title +
             '">' +
-            '<img src="' +
+            '<img class="progressive-preview" src="' +
+            previewImage +
+            '" alt="" aria-hidden="true" loading="eager" decoding="async" />' +
+            '<img class="progressive-full" src="' +
             image +
             '" alt="' +
             entry.title +
-            '" loading="lazy" />' +
+            '" loading="eager" decoding="async" />' +
             "</button>" +
             "</article>"
           );
@@ -586,6 +590,26 @@
     }
   }
 
+  function setupProgressiveImages() {
+    document.querySelectorAll(".progressive-media").forEach(function (media) {
+      const fullImage = media.querySelector(".progressive-full");
+      if (!fullImage) {
+        return;
+      }
+
+      function markLoaded() {
+        media.classList.add("is-loaded");
+      }
+
+      if (fullImage.complete) {
+        markLoaded();
+        return;
+      }
+
+      fullImage.addEventListener("load", markLoaded, { once: true });
+    });
+  }
+
   if (page === "home") {
     renderHome();
   }
@@ -595,6 +619,7 @@
   }
 
   setupMobileNav();
+  setupProgressiveImages();
   revealElements();
   bindScrollTop();
   setupImageLightbox();
