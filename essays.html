@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>文章随笔 | onCJonely</title>
+    <meta name="description" content="晨清的文章与随笔列表页。" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Cormorant+Garamond:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body data-page="module" data-module="essays">
+    <div class="site-shell inner-shell">
+      <header class="topbar solid">
+        <a class="brand" href="./index.html" aria-label="返回首页">
+          <span class="brand-en">onCJonely</span>
+          <span class="brand-divider"></span>
+          <span class="brand-cn">晨清</span>
+        </a>
+        <nav class="topnav" aria-label="主导航">
+          <a href="./index.html">首页</a>
+          <a href="./books.html">书籍</a>
+          <a class="is-active" href="./essays.html">文章</a>
+          <a href="./photography.html">摄影</a>
+          <a href="./food.html">美食</a>
+        </nav>
+      </header>
+
+      <main class="module-page">
+        <section id="module-hero" class="module-hero"></section>
+        <section class="module-content">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">晨清手记</p>
+              <h2>我把来不及说完的心事、迟迟不散的念头，都写进这里</h2>
+            </div>
+            <p>
+              有些时刻不适合立刻说出口，却适合在字句里慢慢落下，等很久以后回看，仍能认出当时的自己。
+            </p>
+          </div>
+          <div id="module-grid" class="masonry-grid" aria-live="polite"></div>
+        </section>
+      </main>
+
+      <button class="floating-cta" type="button" data-scroll-top aria-label="回到顶部">
+        <span>TOP</span>
+      </button>
+    </div>
+
+    <script src="./site-data.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>美食清单 | onCJonely</title>
+    <meta name="description" content="晨清的食光片页，收着街巷里的相遇与厨房里的烟火温度。" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Cormorant+Garamond:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body data-page="module" data-module="food">
+    <div class="site-shell inner-shell">
+      <header class="topbar solid">
+        <a class="brand" href="./index.html" aria-label="返回首页">
+          <span class="brand-en">onCJonely</span>
+          <span class="brand-divider"></span>
+          <span class="brand-cn">晨清</span>
+        </a>
+        <nav class="topnav" aria-label="主导航">
+          <a href="./index.html">首页</a>
+          <a href="./books.html">书籍</a>
+          <a href="./essays.html">文章</a>
+          <a href="./photography.html">摄影</a>
+          <a class="is-active" href="./food.html">美食</a>
+        </nav>
+      </header>
+
+      <main class="module-page">
+        <section id="module-hero" class="module-hero"></section>
+        <section class="module-content">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">晨清食光</p>
+              <h2>我把认真吃过的一餐、亲手做过的一味，都留成日子里的烟火回声</h2>
+            </div>
+            <p>
+              有的是街巷里忽然让人记住的味道，有的是厨房里慢慢炖出来的安慰，它们都让寻常日子有了值得珍藏的温度。
+            </p>
+          </div>
+          <div id="module-grid" class="masonry-grid" aria-live="polite"></div>
+          <div id="module-series-content" class="series-panels" aria-live="polite"></div>
+        </section>
+      </main>
+
+      <button class="floating-cta" type="button" data-scroll-top aria-label="回到顶部">
+        <span>TOP</span>
+      </button>
+    </div>
+
+    <script src="./site-data.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>
